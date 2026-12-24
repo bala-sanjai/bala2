@@ -1,0 +1,289 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elite Motors | Luxury Cars</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #080808;
+    color: white;
+}
+
+header {
+    background: #111;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #c9a44c;
+}
+
+.logo {
+    color: #d6b45c;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: #d6b45c;
+}
+
+.hero {
+    min-height: 500px;
+    background:
+    linear-gradient(#0009,#0009),
+    url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1600&q=85');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 8%;
+}
+
+.hero h1 {
+    font-size: 55px;
+    color: #d6b45c;
+}
+
+.hero p {
+    font-size: 19px;
+    margin: 20px 0;
+}
+
+.btn {
+    background: #d6b45c;
+    color: black;
+    padding: 13px 25px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+    width: fit-content;
+}
+
+section {
+    padding: 60px 8%;
+}
+
+.heading {
+    text-align: center;
+    font-size: 35px;
+    color: #d6b45c;
+    margin-bottom: 35px;
+}
+
+.search {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 30px;
+    background: #181818;
+    color: white;
+    border: 1px solid #d6b45c;
+}
+
+.cars {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+    gap: 25px;
+}
+
+.car-card {
+    background: #151515;
+    border: 1px solid #333;
+    transition: 0.3s;
+}
+
+.car-card:hover {
+    transform: translateY(-8px);
+    border-color: #d6b45c;
+}
+
+.car-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.car-info {
+    padding: 20px;
+}
+
+.car-info h3 {
+    color: #d6b45c;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 21px;
+    margin: 15px 0;
+}
+
+.about {
+    background: #151515;
+    text-align: center;
+    line-height: 1.8;
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    margin: 15px;
+}
+
+footer {
+    text-align: center;
+    background: #111;
+    padding: 25px;
+    color: #aaa;
+    border-top: 1px solid #c9a44c;
+}
+
+@media(max-width:600px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+    nav a {
+        margin: 8px;
+        font-size: 13px;
+    }
+    .hero h1 {
+        font-size: 36px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ELITE MOTORS</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#cars">Cars</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>DRIVE YOUR DREAM</h1>
+    <p>Experience luxury. Experience perfection.</p>
+    <a href="#cars" class="btn">EXPLORE COLLECTION</a>
+</div>
+
+<section id="cars">
+    <h2 class="heading">OUR LUXURY COLLECTION</h2>
+
+    <input class="search" type="text"
+    id="search" placeholder="Search your dream car...">
+
+    <div class="cars" id="carList">
+
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800">
+            <div class="car-info">
+                <h3>Porsche 911</h3>
+                <p>Luxury Sports Car | Petrol</p>
+                <div class="price">₹2.00 Crore*</div>
+                <button class="btn" onclick="book('Porsche 911')">Book Now</button>
+            </div>
+        </div>
+
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800">
+            <div class="car-info">
+                <h3>BMW M4</h3>
+                <p>Performance Coupe | Petrol</p>
+                <div class="price">₹1.50 Crore*</div>
+                <button class="btn" onclick="book('BMW M4')">Book Now</button>
+            </div>
+        </div>
+
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1614200187524-dc4b892acf16?w=800">
+            <div class="car-info">
+                <h3>Mercedes-Benz</h3>
+                <p>Luxury Sedan | Petrol</p>
+                <div class="price">₹1.80 Crore*</div>
+                <button class="btn" onclick="book('Mercedes-Benz')">Book Now</button>
+            </div>
+        </div>
+
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?w=800">
+            <div class="car-info">
+                <h3>Lamborghini</h3>
+                <p>Supercar | Petrol</p>
+                <div class="price">₹4.00 Crore*</div>
+                <button class="btn" onclick="book('Lamborghini')">Book Now</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2 class="heading">ABOUT ELITE MOTORS</h2>
+    <p>
+        Welcome to Elite Motors, your destination for premium
+        luxury automobiles. We bring you exceptional cars,
+        outstanding service and unforgettable driving experiences.
+    </p>
+</section>
+
+<section class="contact" id="contact">
+    <h2 class="heading">CONTACT US</h2>
+    <p>Visit our luxury showroom today.</p>
+    <p>📍 Chennai, Tamil Nadu, India</p>
+    <p>📞 +91 98765 43210</p>
+    <p>✉️ elitemotors@example.com</p>
+    <a class="btn" href="https://wa.me/919876543210">
+        CHAT ON WHATSAPP
+    </a>
+</section>
+
+<footer>
+    © 2026 ELITE MOTORS | All Rights Reserved
+</footer>
+
+<script>
+function book(car) {
+    alert("Thank you for your interest in " + car +
+    "! Please contact our showroom to book a test drive.");
+}
+
+document.getElementById("search").addEventListener("input",
+function() {
+    let value = this.value.toLowerCase();
+    let cards = document.querySelectorAll(".car-card");
+
+    cards.forEach(card => {
+        let name = card.querySelector("h3").innerText.toLowerCase();
+        card.style.display = name.includes(value) ? "" : "none";
+    });
+});
+</script>
+
+</body>
+</html>
